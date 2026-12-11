@@ -1,8 +1,8 @@
 {
     "bucket": "veda-data-store-staging",
     "discovery": "s3",
-    "collection": "eis-fedsoutput-snapshot",
-    "filename_regex": "^(.*)snapshot_perimeter_nrt_(conus|borealna|russiaeast).gpkg$",
+    "collection": "eis_fedsoutput_snapshot",
+    "filename_regex": "^(.*)snapshot_(perimeter|fireline|newfirepix)_nrt_(conus|borealna|russiaeast).gpkg$",
     "prefix": "EIS/FEDSoutput/Snapshot/",
     "vector": true,
     "id_template": "{}",
