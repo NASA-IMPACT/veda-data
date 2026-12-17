@@ -9,7 +9,7 @@ repos:
         exclude: ^ingestion-data/.*$
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -28,6 +28,6 @@ repos:
         - "/tool/markdownlint-cli2"
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.6
+    rev: 0.13.9
     hooks:
       - id: uv-lock
